@@ -34,8 +34,8 @@ function home() {
   decodeAll(view);
   liveLines(view);
   const notes = [...view.querySelectorAll(".notes p")];
-  const wide = [[3, 22], [27, 30], [45, 15], [70, 17], [3, 66], [27, 75], [50, 70], [74, 72]];
-  const narrow = [[6, 21], [55, 22], [6, 29], [55, 66], [6, 66], [55, 29]];
+  const wide = [[3, 22], [27, 21], [45, 14], [70, 17], [3, 66], [22, 70], [48, 66], [74, 70]];
+  const narrow = [[4, 21], [49, 22], [4, 30], [49, 66], [4, 66], [49, 30]];
   let next = 0, which = 0;
   const used = new Map();
   const place = (el) => {
