@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Chris Yang · Product Designer</title>
+  <meta name="description" content="Chris Yang, senior product designer. Study apps, brand systems and data-heavy products.">
+  <!-- Private showcase for selected companies: keep it out of search results -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" href="media/me/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-booting">
+
+  <canvas id="nebula" aria-hidden="true"></canvas>
+
+  <main id="view" aria-live="polite"></main>
+
+  <nav class="nav" aria-label="Main">
+    <a href="#/" data-nav="home" style="--i:0">Main</a>
+    <a href="#/work" data-nav="work" style="--i:1">Work</a>
+    <a href="#/about" data-nav="about" style="--i:2">About</a>
+    <a href="#/contact" data-nav="contact" style="--i:3">Get in touch</a>
+  </nav>
+
+  <div class="corner corner-bl">
+    <a href="https://drive.google.com/file/d/1PKk_yvtjGGQ4_b9qK4UiG_FFVXlT4Xbw/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
+    <a href="mailto:chris.yang.design@gmail.com">Email</a>
+  </div>
+  <div class="corner corner-br">
+    <a href="https://chrisyang.net" target="_blank" rel="noopener">chrisyang.net</a>
+  </div>
+
+  <div class="side-mark">© Chris Yang — SF Bay Area</div>
+  <button class="sound" type="button" aria-pressed="false" aria-label="Turn sound on">
+    <svg viewBox="0 0 12 28" width="12" height="28" aria-hidden="true"><path class="wave" d="M6 2 C6 8 6 8 6 14 C6 20 6 20 6 26" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+    <span>Sound</span>
+  </button>
+
+  <div class="edge edge-top" aria-hidden="true"></div>
+  <div class="edge edge-bottom" aria-hidden="true"></div>
+
+  <div class="cursor" aria-hidden="true"><i></i></div>
+
+  <div class="boot" role="dialog" aria-label="Intro">
+    <div class="boot-tl"><span>Local time</span><span class="dim" data-boot-date></span></div>
+    <div class="boot-tr"><span data-boot-clock></span><span class="dim" data-boot-zone></span></div>
+    <div class="boot-center">
+      <h1>chrisyang</h1>
+      <button class="boot-enter" type="button" disabled><span>Enter</span><span aria-hidden="true">→</span></button>
+      <p class="dim">Sound is optional</p>
+    </div>
+    <div class="boot-log" aria-hidden="true"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/nebula.js"></script>
+  <script src="js/worklist.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
